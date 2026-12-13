@@ -1,0 +1,4 @@
+# Installers go into Releases, never into the repository itself.
+*
+!.gitignore
+!README.md

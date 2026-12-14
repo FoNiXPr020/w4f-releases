@@ -6,7 +6,7 @@ This page holds the installers. W4F itself is at [w4f.live](https://w4f.live).
 
 ## Install
 
-1. Open [Releases](https://github.com/FoNiXPr020/w4f-releases/releases) and download `W4F-Setup-<version>.exe` from the newest one.
+1. Download [W4F-Setup.exe](https://github.com/FoNiXPr020/w4f-releases/releases/latest/download/W4F-Setup.exe), always the newest version.
 2. Open the file. W4F installs for your Windows account only and starts by itself.
 
 Needs 64-bit Windows 10 or 11. After that, W4F keeps itself up to date.
@@ -18,7 +18,7 @@ Only download W4F from here or from w4f.live.
 Every release has a `SHA256SUMS.txt`. In PowerShell, this must print the same code:
 
 ```powershell
-(Get-FileHash .\W4F-Setup-<version>.exe -Algorithm SHA256).Hash.ToLower()
+(Get-FileHash .\W4F-Setup.exe -Algorithm SHA256).Hash.ToLower()
 ```
 
 Updates are also signed. An installed W4F refuses any update that doesn't carry our signature.
